@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+uv.lock
+
+# Large model files
+*.bin
+*.safetensors
+*.gguf
+checkpoints/
+
+# IDE
+.vscode/
+.idea/
